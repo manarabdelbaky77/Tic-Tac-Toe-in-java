@@ -1,0 +1,29 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.XO_Game" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.XO_Game" parent="Base.Theme.XO_Game" />
+
+    <style name="alertDialogStyle" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="android:textSize">40sp</item>
+    </style>
+
+
+    <style name="MyAlertDialogTheme" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <!-- Title text -->
+        <item name="android:titleTextStyle">@style/DialogTitleText</item>
+        <!-- Message text -->
+        <item name="android:dialogMessage">@style/DialogMessageText</item>
+    </style>
+
+    <style name="DialogTitleText" parent="@android:style/TextAppearance.Large">
+        <item name="android:textSize">40sp</item>
+    </style>
+
+    <style name="DialogMessageText" parent="@android:style/TextAppearance.Small">
+        <item name="android:textSize">30sp</item>
+    </style>
+</resources>

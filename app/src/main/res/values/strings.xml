@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">XO_Game</string>
+    <string name="game">XO_Game</string>
+    <string name="choose_first_player_sign">Choose First player sign</string>
+    <string name="turn">player1\'s turn</string>
+    <string name="timer">00:00</string>
+    <string name="secondplayer_sturn">second player\'s Turn</string>
+    <string name="firstplayer_sturn">first player\'s Turn</string>
+</resources>
